@@ -1,0 +1,24 @@
+{
+  "name": "@f-tiger/consentzero",
+  "version": "1.0.0",
+  "description": "Zero signup, zero monthly bloat. Test any domain or config live at the edge, preview Fix #1 free, and download the complete production fix pack for $9.90.",
+  "type": "module",
+  "bin": {
+    "consentzero": "./bin/consentzero.mjs"
+  },
+  "keywords": [
+    "consentzero",
+    "mcp",
+    "agent-skill",
+    "llms-txt",
+    "ucp",
+    "cloudflare-workers",
+    "opc"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/f-tiger/consentzero.git"
+  },
+  "homepage": "https://consentzero.siteready-eu.com/"
+}
