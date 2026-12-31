@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "name": "consentzero",
+  "title": "ConsentZero Edge Compiler",
+  "homepage": "https://consentzero.siteready-eu.com/",
+  "skills": [
+    {
+      "name": "consentzero",
+      "path": "skills/consentzero/SKILL.md"
+    }
+  ]
+}
